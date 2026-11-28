@@ -15,10 +15,16 @@
         <item name="elevation">0dp</item>
         <item name="itemActiveIndicatorStyle">@style/Widget.SketchwarePro.BottomNavigationView.ActiveIndicator</item>
         <item name="labelVisibilityMode">labeled</item>
+        <item name="itemIconSize">20dp</item>
+        <item name="itemPaddingTop">5dp</item>
+        <item name="itemPaddingBottom">4dp</item>
+        <item name="itemHorizontalTranslationEnabled">false</item>
     </style>
 
     <style name="Widget.SketchwarePro.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
         <item name="android:color">@color/ios_surface_secondary</item>
+        <item name="height">28dp</item>
+        <item name="width">46dp</item>
     </style>
 
     <style name="Widget.SketchwarePro.CollapsingToolbar" parent="Widget.Material3Expressive.CollapsingToolbar.Large">
