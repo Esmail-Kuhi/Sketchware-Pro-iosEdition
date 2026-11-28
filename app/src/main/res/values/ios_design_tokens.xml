@@ -1,0 +1,11 @@
+<resources>
+    <!-- iOS Edition design tokens: Android 8+ compatible, no platform blur dependency. -->
+    <color name="ios_background">#F4F5F9</color>
+    <color name="ios_surface">#FFFFFF</color>
+    <color name="ios_surface_secondary">#EEF0F5</color>
+    <color name="ios_separator">#E1E4EB</color>
+    <color name="ios_text_primary">#171A22</color>
+    <color name="ios_text_secondary">#737B8C</color>
+    <color name="ios_accent">#0A84FF</color>
+    <color name="ios_accent_pressed">#006FE6</color>
+</resources>
