@@ -39,6 +39,10 @@
     </style>
 
     <style name="Widget.SketchwarePro.NavigationView.Main" parent="Widget.Material3.NavigationView">
+        <item name="android:background">@color/ios_surface</item>
+        <item name="itemIconTint">@color/ios_text_secondary</item>
+        <item name="itemTextColor">@color/ios_text_primary</item>
+        <item name="itemVerticalPadding">12dp</item>
         <item name="dividerInsetEnd">@dimen/main_drawer_horizontal_padding</item>
         <item name="dividerInsetStart">@dimen/main_drawer_horizontal_padding</item>
         <item name="itemHorizontalPadding">@dimen/main_drawer_horizontal_padding</item>
