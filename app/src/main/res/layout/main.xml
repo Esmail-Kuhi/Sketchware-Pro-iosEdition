@@ -85,7 +85,7 @@
             android:layout_height="wrap_content"
             android:layout_gravity="end|bottom"
             android:layout_marginEnd="16dp"
-            android:layout_marginBottom="96dp"
+            android:layout_marginBottom="92dp"
             android:text="@string/common_word_new_project"
             android:textColor="@android:color/white"
             app:backgroundTint="@color/ios_accent"
@@ -97,23 +97,24 @@
             tools:ignore="ContentDescription" />
 
         <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_gravity="bottom"
-            android:layout_marginHorizontal="16dp"
-            android:layout_marginBottom="12dp"
+            android:layout_width="188dp"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="16dp"
             app:cardBackgroundColor="@color/ios_surface"
-            app:cardCornerRadius="28dp"
-            app:cardElevation="6dp"
+            app:cardCornerRadius="32dp"
+            app:cardElevation="4dp"
             app:strokeColor="@color/ios_separator"
             app:strokeWidth="1dp">
 
             <com.google.android.material.bottomnavigation.BottomNavigationView
                 android:id="@+id/bottom_nav"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_gravity="bottom"
+                android:layout_height="match_parent"
                 android:background="@android:color/transparent"
+                app:labelVisibilityMode="labeled"
+                app:itemIconSize="20dp"
+                app:itemHorizontalTranslationEnabled="false"
                 app:menu="@menu/main_menu" />
 
         </com.google.android.material.card.MaterialCardView>
