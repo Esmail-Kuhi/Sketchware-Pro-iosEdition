@@ -25,6 +25,31 @@
                 android:layout_height="match_parent"
                 android:orientation="vertical">
 
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="20dp"
+                    android:paddingTop="18dp"
+                    android:paddingBottom="4dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/ios_home_workspace_title"
+                        android:textColor="@color/ios_text_primary"
+                        android:textSize="27sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="@string/ios_home_workspace_subtitle"
+                        android:textColor="@color/ios_text_secondary"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
                 <FrameLayout
                     android:id="@+id/special_action_container"
                     android:layout_width="match_parent"
@@ -44,10 +69,10 @@
                         android:id="@+id/title_container"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
+                        android:layout_marginTop="22dp"
                         android:layout_marginBottom="8dp"
                         android:layout_marginStart="20dp"
-                        android:layout_marginEnd="4dp"
+                        android:layout_marginEnd="12dp"
                         android:gravity="center_vertical"
                         android:orientation="horizontal">
 
@@ -55,14 +80,15 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="@string/common_word_projects"
+                            android:text="@string/ios_home_projects_heading"
+                            android:textColor="@color/ios_text_primary"
                             android:textAppearance="?attr/textAppearanceTitleLargeEmphasized" />
 
                         <ImageView
                             android:id="@+id/icon_sort"
-                            android:layout_width="@dimen/mtrl_min_touch_target_size"
-                            android:layout_height="@dimen/mtrl_min_touch_target_size"
-                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:background="@drawable/ios_toolbar_surface"
                             android:scaleType="centerInside"
                             app:srcCompat="@drawable/ic_mtrl_sort" />
                     </LinearLayout>
@@ -91,7 +117,7 @@
                         android:clipToPadding="false"
                         android:nestedScrollingEnabled="true"
                         android:paddingHorizontal="8dp"
-                        android:paddingTop="4dp"
+                        android:paddingTop="6dp"
                         android:paddingBottom="112dp"
                         android:splitMotionEvents="false"
                         android:transitionGroup="true"
