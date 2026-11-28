@@ -181,6 +181,7 @@ public class ProjectsFragment extends DA {
                         @Override
                         public boolean onQueryTextChange(String s) {
                             projectsAdapter.filterData(s);
+                            updateEmptyState();
                             return false;
                         }
 
@@ -215,6 +216,24 @@ public class ProjectsFragment extends DA {
         }
     }
 
+    private void updateEmptyState() {
+        if (binding == null || projectsAdapter == null) return;
+
+        boolean hasVisibleProjects = projectsAdapter.getItemCount() > 0;
+        binding.emptyState.setVisibility(hasVisibleProjects ? View.GONE : View.VISIBLE);
+        binding.myprojects.setVisibility(hasVisibleProjects ? View.VISIBLE : View.GONE);
+
+        boolean searching = projectsSearchView != null
+                && !projectsSearchView.getQuery().toString().trim().isEmpty();
+        if (searching && !hasVisibleProjects) {
+            binding.emptyTitle.setText(R.string.ios_home_no_results_title);
+            binding.emptyMessage.setText(R.string.ios_home_no_results_message);
+        } else {
+            binding.emptyTitle.setText(R.string.ios_home_empty_title);
+            binding.emptyMessage.setText(R.string.ios_home_empty_message);
+        }
+    }
+
     public void refreshProjectsList() {
         // Check if the fragment is still attached to the activity
         if (!isAdded()) return;
@@ -246,6 +265,7 @@ public class ProjectsFragment extends DA {
                         diffResult.dispatchUpdatesTo(projectsAdapter);
                         if (projectsSearchView != null)
                             projectsAdapter.filterData(projectsSearchView.getQuery().toString());
+                        updateEmptyState();
                     }
                 });
             }
