@@ -30,6 +30,12 @@
         <item name="popupMenuStyle">@style/Widget.Material3.PopupMenu</item>
         <item name="android:popupMenuStyle">@style/Widget.Material3.PopupMenu</item>
         <item name="materialCardViewStyle">?attr/materialCardViewFilledStyle</item>
+        <item name="materialButtonStyle">@style/Widget.SketchwarePro.Button</item>
+        <item name="popupMenuStyle">@style/Widget.SketchwarePro.PopupMenu</item>
+        <item name="android:windowBackground">@color/ios_background</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">@bool/is_light_theme</item>
+        <item name="android:windowLightNavigationBar">@bool/is_light_theme</item>
         <item name="materialCardViewFilledStyle">@style/Widget.SketchwarePro.CardView</item>
         <!-- Type styles. -->
         <item name="textAppearanceDisplayLarge">@style/TextAppearance.SketchwarePro.DisplayLarge</item>
