@@ -175,6 +175,8 @@ public class ProjectsFragment extends DA {
                 menuInflater.inflate(R.menu.projects_fragment_menu, menu);
                 projectsSearchView = (SearchView) menu.findItem(R.id.searchProjects).getActionView();
                 if (projectsSearchView != null) {
+                    projectsSearchView.setQueryHint(getString(R.string.ios_home_search_hint));
+                    projectsSearchView.setMaxWidth(Integer.MAX_VALUE);
                     projectsSearchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
                         @Override
                         public boolean onQueryTextChange(String s) {
