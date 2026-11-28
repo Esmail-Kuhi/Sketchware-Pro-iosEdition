@@ -1,0 +1,39 @@
+<resources>
+    <!-- Main application shell: refined iOS-inspired pill toolbar and floating action. -->
+    <style name="Widget.SketchwarePro.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/ios_surface</item>
+        <item name="elevation">0dp</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.SketchwarePro.BottomNavigationView.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="Widget.SketchwarePro.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/ios_surface_secondary</item>
+    </style>
+
+    <style name="Widget.SketchwarePro.CardView" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardBackgroundColor">@color/ios_surface</item>
+        <item name="strokeColor">@color/ios_separator</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.SketchwarePro.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Large</item>
+    </style>
+
+    <style name="Theme.SketchwarePro" parent="Theme.SketchwarePro">
+        <item name="android:colorAccent">@color/ios_accent</item>
+        <item name="colorPrimary">@color/ios_accent</item>
+        <item name="colorSecondary">@color/ios_accent</item>
+        <item name="colorControlActivated">@color/ios_accent</item>
+        <item name="colorSurface">@color/ios_background</item>
+        <item name="colorSurfaceContainer">@color/ios_surface</item>
+        <item name="colorSurfaceContainerLow">@color/ios_surface_secondary</item>
+        <item name="android:windowBackground">@color/ios_background</item>
+        <item name="android:navigationBarColor">@color/ios_background</item>
+        <item name="android:statusBarColor">@color/ios_background</item>
+        <item name="android:windowLightStatusBar">@bool/is_light_theme</item>
+        <item name="android:windowLightNavigationBar">@bool/is_light_theme</item>
+    </style>
+</resources>
