@@ -1,6 +1,17 @@
 <resources>
     <style name="Base.Theme.SketchwarePro" parent="Scheme.SketchwarePro.DayNight" />
     <style name="Theme.SketchwarePro" parent="Platform.Theme.SketchwarePro">
+        <!-- iOS Edition core palette -->
+        <item name="android:colorAccent">@color/ios_accent</item>
+        <item name="colorPrimary">@color/ios_accent</item>
+        <item name="colorSecondary">@color/ios_accent</item>
+        <item name="colorControlActivated">@color/ios_accent</item>
+        <item name="colorSurface">@color/ios_background</item>
+        <item name="android:windowBackground">@color/ios_background</item>
+        <item name="colorSurfaceContainer">@color/ios_surface</item>
+        <item name="colorSurfaceContainerLow">@color/ios_surface_secondary</item>
+        <item name="android:navigationBarColor">@color/ios_background</item>
+        <item name="android:statusBarColor">@color/ios_background</item>
         <item name="bottomNavigationStyle">@style/Widget.SketchwarePro.BottomNavigationView</item>
         <item name="chipStyle">@style/Widget.SketchwarePro.Chip</item>
         <item name="collapsingToolbarLayoutStyle">?attr/collapsingToolbarLayoutLargeStyle</item>
@@ -14,9 +25,11 @@
         <item name="tabStyle">@style/Widget.SketchwarePro.TabLayout</item>
         <item name="alertDialogTheme">@style/ThemeOverlay.SketchwarePro.AlertDialog</item>
         <item name="materialAlertDialogTheme">@style/ThemeOverlay.SketchwarePro.AlertDialog</item>
-        <item name="popupMenuStyle">@style/Widget.Material3.PopupMenu</item>
-        <item name="android:popupMenuStyle">@style/Widget.Material3.PopupMenu</item>
+        <item name="popupMenuStyle">@style/Widget.SketchwarePro.PopupMenu</item>
+        <item name="android:popupMenuStyle">@style/Widget.SketchwarePro.PopupMenu</item>
         <item name="materialCardViewStyle">?attr/materialCardViewFilledStyle</item>
+        <item name="materialButtonStyle">@style/Widget.SketchwarePro.Button</item>
+        <item name="android:windowActionModeOverlay">true</item>
         <item name="materialCardViewFilledStyle">@style/Widget.SketchwarePro.CardView</item>
         <!-- Type styles. -->
         <item name="textAppearanceDisplayLarge">@style/TextAppearance.SketchwarePro.DisplayLarge</item>

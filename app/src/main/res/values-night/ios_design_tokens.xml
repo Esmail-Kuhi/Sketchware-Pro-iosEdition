@@ -1,0 +1,11 @@
+<resources>
+    <!-- Deep neutral surfaces keep contrast high; glass effects remain optional. -->
+    <color name="ios_background">#090A0E</color>
+    <color name="ios_surface">#14161C</color>
+    <color name="ios_surface_secondary">#1B1E26</color>
+    <color name="ios_separator">#292D37</color>
+    <color name="ios_text_primary">#F5F6FA</color>
+    <color name="ios_text_secondary">#9AA2B1</color>
+    <color name="ios_accent">#0A84FF</color>
+    <color name="ios_accent_pressed">#409CFF</color>
+</resources>

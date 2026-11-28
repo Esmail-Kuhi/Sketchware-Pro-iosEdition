@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ios_home_brand_title">Sketchware Pro</string>
+    <string name="ios_home_brand_subtitle">iOS Edition</string>
+    <string name="ios_home_workspace_title">Your workspace</string>
+    <string name="ios_home_workspace_subtitle">Create, manage and build your Android apps</string>
+    <string name="ios_home_projects_heading">My projects</string>
+    <string name="ios_home_search_hint">Search projects</string>
+    <string name="ios_home_empty_title">Your next idea starts here</string>
+    <string name="ios_home_empty_message">Create a project or restore one from a backup to get started.</string>
+    <string name="ios_home_no_results_title">No matching projects</string>
+    <string name="ios_home_no_results_message">Try another project name, app name or package ID.</string>
+    <string name="ios_home_new_project_heading">Let’s build your next app</string>
+    <string name="ios_home_new_project_description">Set up your app name, package and project details.</string>
+</resources>
