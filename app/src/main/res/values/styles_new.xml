@@ -23,8 +23,8 @@
 
     <style name="Widget.SketchwarePro.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
         <item name="android:color">@color/ios_surface_secondary</item>
-        <item name="height">28dp</item>
-        <item name="width">46dp</item>
+        <item name="android:height">28dp</item>
+        <item name="android:width">46dp</item>
     </style>
 
     <style name="Widget.SketchwarePro.CollapsingToolbar" parent="Widget.Material3Expressive.CollapsingToolbar.Large">
