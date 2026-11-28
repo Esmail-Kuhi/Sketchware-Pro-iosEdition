@@ -8,6 +8,8 @@
     <string name="ios_home_search_hint">Search projects</string>
     <string name="ios_home_empty_title">Your next idea starts here</string>
     <string name="ios_home_empty_message">Create a project or restore one from a backup to get started.</string>
+    <string name="ios_home_no_results_title">No matching projects</string>
+    <string name="ios_home_no_results_message">Try another project name, app name or package ID.</string>
     <string name="ios_home_new_project_heading">Let’s build your next app</string>
     <string name="ios_home_new_project_description">Set up your app name, package and project details.</string>
 </resources>
